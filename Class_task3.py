@@ -12,6 +12,15 @@ if int(ussdInput) == 1:
 elif int(ussdInput) == 2:
     print("1: Buy for self\n2: Buy for others")
     airtimeInput = input("Enter option here: ")
+    if airtimeInput == "1":
+        print("You have chosen to buy airtime for yourself.")
+    elif airtimeInput == "2":
+        print("You have chosen to buy airtime for others.")
+        print("Enter phone number: ")
+        phoneNumber = input()
+        print("Enter amount: ")
+        amount = input()
+        print(f"You have chosen to buy airtime worth {amount} for {phoneNumber}.")
 elif int(ussdInput) == 3:
     print("1: Enter password")
     password = input("Enter your password: ")
